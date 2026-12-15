@@ -1,0 +1,16 @@
+# Go-binärer och build-output
+*.exe
+*.out
+*.test
+/bin/
+/dist/
+gomovies
+
+# Hemligheter och lokal konfig
+.env
+*.env
+.vscode/
+
+# OS-skräp
+Thumbs.db
+.DS_Store

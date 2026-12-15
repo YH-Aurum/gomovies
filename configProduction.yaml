@@ -1,0 +1,8 @@
+# RUNENVIRONMENT=Production: MySQL
+database:
+  file: ""
+  sql-server: "mysql"
+  sql-database: "movies"
+  sql-user: "movies"
+  sql-port: 3306
+  # lösenordet kommer från miljövariabeln DB_PASSWORD

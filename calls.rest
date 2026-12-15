@@ -1,0 +1,38 @@
+### hälsa
+GET http://localhost:8080/healthz
+
+### alla filmer
+GET http://localhost:8080/api/movies
+
+### en film
+GET http://localhost:8080/api/movies/1
+
+### finns inte -> 404
+GET http://localhost:8080/api/movies/9999
+
+### ny film
+POST http://localhost:8080/api/movies
+Content-Type: application/json
+
+{
+  "title": "Fucking Åmål",
+  "director": "Lukas Moodysson",
+  "year": 1998,
+  "ageLimit": 11,
+  "rating": 5
+}
+
+### uppdatera
+PUT http://localhost:8080/api/movies/1
+Content-Type: application/json
+
+{
+  "title": "Jönssonligan",
+  "director": "Mikael Ekman",
+  "year": 1981,
+  "ageLimit": 7,
+  "rating": 5
+}
+
+### ta bort
+DELETE http://localhost:8080/api/movies/3

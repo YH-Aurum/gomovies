@@ -1,0 +1,8 @@
+# Lokalt: SQLite-fil
+database:
+  file: "movies.db"
+  sql-server: "127.0.0.1"
+  sql-database: "movies"
+  sql-user: "movies"
+  sql-port: 3306
+  # sql-pass: lägg ALDRIG lösenord här – använd DB_PASSWORD i .env
