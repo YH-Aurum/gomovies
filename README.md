@@ -1,7 +1,7 @@
 # gomovies
 
 En enkel filmlista (REST-API) som används för att lära sig CI/CD i kursen Cloud Native Computing.
-Samma upplägg som kursens exempel *gohockey*: Go, Gin, GORM och SQLite/MySQL.
+Det följer upplägget som kursens exempel *gohockey*: Go, Gin, GORM och SQLite/MySQL.
 
 ## Kom igång
 
